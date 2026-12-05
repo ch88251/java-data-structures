@@ -30,8 +30,12 @@ public class MessageQueue {
 
     public void processAll() {
       Message message;
-      while ((message = messages.pollFirst()) != null) {
-        System.out.println(message);
+      while ((message = dequeue()) != null) {
+        System.out.printf(
+            "Processing: %s - %s%n",
+            message.id(),
+            message.payload()
+        );
       }
     }
 }
