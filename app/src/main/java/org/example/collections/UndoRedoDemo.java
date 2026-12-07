@@ -1,7 +1,20 @@
 package org.example.collections;
 
+/**
+ * Demonstrates {@link UndoRedoManager} by making a series of edits, then
+ * undoing and redoing them and printing the text after each step.
+ */
 public class UndoRedoDemo {
 
+    private UndoRedoDemo() {
+        // Not instantiable: this class only holds the demo's entry point.
+    }
+
+    /**
+     * Runs the demo.
+     *
+     * @param args command-line arguments (not used)
+     */
     public static void main(String[] args) {
 
         var editor = new UndoRedoManager(10);

@@ -2,8 +2,21 @@ package org.example.collections;
 
 import java.time.Instant;
 
+/**
+ * Demonstrates {@link MessageQueue} by enqueuing a few messages, then
+ * processing them in FIFO order.
+ */
 public class Main {
 
+    private Main() {
+        // Not instantiable: this class only holds the demo's entry point.
+    }
+
+    /**
+     * Runs the demo.
+     *
+     * @param args command-line arguments (not used)
+     */
     public static void main(String[] args) {
 
         var queue = new MessageQueue();
