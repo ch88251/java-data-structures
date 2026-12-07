@@ -3,6 +3,9 @@ package org.example.collections;
 import java.util.ArrayDeque;
 import java.util.Deque;
 
+import java.util.function.Consumer;
+
+
 public class MessageQueue {
 
     private final Deque<Message> messages =
@@ -28,14 +31,10 @@ public class MessageQueue {
       return messages.isEmpty();
     }
 
-    public void processAll() {
+    public void processAll(Consumer<Message> processor) {
       Message message;
       while ((message = dequeue()) != null) {
-        System.out.printf(
-            "Processing: %s - %s%n",
-            message.id(),
-            message.payload()
-        );
+        processor.accept(message);
       }
     }
 }

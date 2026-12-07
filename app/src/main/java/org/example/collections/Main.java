@@ -23,7 +23,7 @@ public class Main {
         System.out.println("Pending: " + queue.size());
         System.out.println("Next: " + queue.peek().id());
 
-        queue.processAll();
+        queue.processAll(System.out::println);
 
         System.out.println("Pending: " + queue.size());
         System.out.println("Empty: " + queue.isEmpty());

@@ -1,4 +1,4 @@
-package org.example;
+package org.example.collections;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
@@ -6,7 +6,7 @@ import org.example.collections.MessageQueue;
 import org.example.collections.Message;
 import java.time.Instant;
 
-class MessageQueueTest {
+public class MessageQueueTest {
 
     @Test 
     void messagesProcessedFIFO() {
